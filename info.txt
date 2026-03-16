@@ -1,0 +1,12 @@
+# Important shortcuts and info:
+
+  * Open terminal with <lead>ft/T
+  * Buffers:
+    * Left/right with H/L
+    * List with <lead>,
+    * Pin buffer with <lead>bp
+    * Close non pinned with <lead>bP
+  * Move to other files in work dir? with <lead><lead>
+  * Move in used order with C-o or C-i
+
+
