@@ -1,5 +1,4 @@
 return {
-  -- 2. ToggleTerm Configuration
   {
     "akinsho/toggleterm.nvim",
     version = "*",
