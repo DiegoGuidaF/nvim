@@ -40,7 +40,7 @@ return {
       direction = "horizontal",
       close_on_exit = true, -- Close window when terminal process exits
       auto_scroll = false,
-      shell = vim.o.shell, -- Use your default shell (zsh)
+      shell = vim.o.shell,
     },
   },
 }
